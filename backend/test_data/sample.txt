@@ -1,0 +1,11 @@
+智能知识库问答助手
+
+本项目是一个基于 RAG 的知识库问答系统。
+
+主要功能：
+1. 上传 PDF、Word、Markdown、TXT 文档
+2. 自动分块并向量化存储
+3. 基于知识库内容进行问答
+4. 回答附带引用来源
+
+技术栈：FastAPI + LangChain + ChromaDB + OpenAI 兼容 API

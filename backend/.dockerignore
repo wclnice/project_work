@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+*.pyo
+.env
+.venv
+venv
+data/
+test_api.py
+verify_*.py
+test_data/
+*.md
